@@ -1,0 +1,67 @@
+body{
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+h1{
+    text-align: center;
+    text-transform: capitalize;
+    margin-top: 20px;
+    font-weight: 100;
+}
+
+.card{
+    box-sizing: border-box;
+    margin: auto;
+    margin-top: 50px;
+    box-shadow: 0 0 40px #0000;
+    width: 700px;
+    padding: 10px;
+}
+
+.card-img-top{
+    display: block;
+    border-radius: 10px;
+    width: 10%;
+    height: 500px;
+}
+.card-footer{
+    text-align: center;
+    padding: 20px;
+}
+
+.card-title{
+    font-size: 1.9em;
+}
+
+.card-text{
+    font-size: 1.2em;
+}
+
+.card a{
+    font-weight: bold;
+    font-size: 1.2em;
+}
+.card a:hover{
+    font-size: 1.3em;
+    text-shadow: 0 0 10px #333333 ;
+}
+
+
+
+@media (max-width:1000px){
+    
+    .card{
+        box-sizing: border-box;
+        margin: auto;
+        margin-top: 50px;
+        box-shadow: 0 0 40px #0000;
+        width: 400px;
+        padding: 10px;
+    }
+
+    .card-footer a{
+        margin: 10px auto;
+    }
+}
+
